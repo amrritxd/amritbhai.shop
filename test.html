@@ -1720,42 +1720,60 @@ img,#pv .ph,.lxme-av img{-webkit-touch-callout:none!important;-webkit-user-drag:
 #app img[src^="data:image"],#pv .ph{pointer-events:auto}
 </style>
 <style id="auroraTheme">
-/* ===== AURORA THEME: naya structure + rang (violet - pink - cyan) ===== */
-:root{--ac:#7c3aed;--ac2:#5b21b6;--acs:rgba(124,58,237,.14);--bg:#f6f3ff;--g1:linear-gradient(135deg,#7c3aed,#c026d3 55%,#ec4899)}
-html body,html body.noselect{background:radial-gradient(520px 320px at 8% -40px,rgba(236,72,153,.18),transparent 70%),radial-gradient(520px 320px at 100% 0,rgba(6,182,212,.16),transparent 70%),linear-gradient(#f6f3ff,#fdf4ff 55%,#fff) fixed!important;color:#1f1147}
+/* ===== AURORA THEME: saare rang variables se chalte hain -> admin (testConfig/thm) se pura theme badal sakta hai ===== */
+:root{--t1:#7c3aed;--t2:#c026d3;--t3:#ec4899;--t4:#f59e0b;--t5:#06b6d4;--r1:124,58,237;--r2:192,38,211;--r3:236,72,153;--r4:245,158,11;--r5:6,182,212;
+--t1l:#ede9fe;--t1m:#ddd6fe;--t1d:#5b21b6;--t3l:#fce7f3;--t3d:#be185d;--t4l:#fef3c7;--t4d:#b45309;--t5l:#cffafe;--t5d:#0e7490;
+--bg1:#f6f3ff;--bg2:#fdf4ff;--bg3:#ffffff;--hdr:#ffffff;--ink:#1f1147;--nav:#ffffff;--navink:#7c6f9c;--card:#ffffff;--inbg:#faf7ff;--inbd:#ddd6fe;
+--ac:var(--t1);--ac2:var(--t1d);--acs:rgba(var(--r1),.14);--bg:var(--bg1);--g1:linear-gradient(135deg,var(--t1),var(--t2) 55%,var(--t3))}
+html body,html body.noselect{background:radial-gradient(520px 320px at 8% -40px,rgba(var(--r3),.18),transparent 70%),radial-gradient(520px 320px at 100% 0,rgba(var(--r5),.16),transparent 70%),linear-gradient(var(--bg1),var(--bg2) 55%,var(--bg3)) fixed!important;color:var(--ink)}
 /* header */
-html body header,html body.noselect header{background:rgba(255,255,255,.94)!important;border-bottom:0!important;box-shadow:0 10px 26px -18px rgba(124,58,237,.7)!important}
-html body header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#06b6d4,#7c3aed,#ec4899,#f59e0b)}
-html body #logoImg{box-shadow:0 0 0 2px #fff,0 0 0 4px #a78bfa!important}
-html body #guideBtn{background:var(--g1)!important;box-shadow:0 8px 16px -8px rgba(192,38,211,.8)!important}
+html body header,html body.noselect header{background:var(--hdr)!important;border-bottom:0!important;box-shadow:0 10px 26px -18px rgba(var(--r1),.7)!important}
+html body header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--t5),var(--t1),var(--t3),var(--t4))}
+html body #logoImg{box-shadow:0 0 0 2px var(--card),0 0 0 4px rgba(var(--r1),.55)!important}
+html body #guideBtn{background:var(--g1)!important;box-shadow:0 8px 16px -8px rgba(var(--r2),.8)!important}
 /* hero + cards */
 html body .gtext{background:var(--g1)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important}
-html body .glass{border-radius:28px!important;background:#fff linear-gradient(90deg,#7c3aed,#ec4899,#f59e0b) top/100% 4px no-repeat!important;border:1px solid rgba(124,58,237,.12)!important;box-shadow:0 18px 38px -22px rgba(124,58,237,.55)!important}
+html body .glass{border-radius:28px!important;background:var(--card) linear-gradient(90deg,var(--t1),var(--t3),var(--t4)) top/100% 4px no-repeat!important;border:1px solid rgba(var(--r1),.12)!important;box-shadow:0 18px 38px -22px rgba(var(--r1),.55)!important}
 /* inputs */
-html body input:not([type=file]):not([type=range]):not([type=checkbox]):not([type=radio]),html body select,html body textarea{background:#faf7ff!important;border:1.5px solid #ddd6fe!important;border-radius:16px!important;color:#1f1147}
-html body input:focus,html body select:focus,html body textarea:focus{border-color:#7c3aed!important;box-shadow:0 0 0 4px rgba(124,58,237,.16)!important}
+html body input:not([type=file]):not([type=range]):not([type=checkbox]):not([type=radio]),html body select,html body textarea{background:var(--inbg)!important;border:1.5px solid var(--inbd)!important;border-radius:16px!important;color:var(--ink)}
+html body input:focus,html body select:focus,html body textarea:focus{border-color:var(--t1)!important;box-shadow:0 0 0 4px rgba(var(--r1),.16)!important}
 /* buttons */
-html body .btnm,html body.noselect .btnm{background:var(--g1)!important;border-radius:999px!important;font-weight:700!important;letter-spacing:.01em;box-shadow:0 16px 28px -14px rgba(192,38,211,.8)!important}
+html body .btnm,html body.noselect .btnm{background:var(--g1)!important;border-radius:999px!important;font-weight:700!important;letter-spacing:.01em;box-shadow:0 16px 28px -14px rgba(var(--r2),.8)!important}
 /* bottom nav = floating pill */
-html body #bnav{left:50%!important;right:auto!important;bottom:calc(12px + var(--sb))!important;width:calc(100% - 28px)!important;max-width:460px!important;transform:translateX(-50%) translateZ(0)!important;border-radius:28px!important;padding:6px!important;background:rgba(255,255,255,.97)!important;box-shadow:0 20px 40px -16px rgba(124,58,237,.6),0 0 0 1px rgba(124,58,237,.12)!important}
+html body #bnav{left:50%!important;right:auto!important;bottom:calc(12px + var(--sb))!important;width:calc(100% - 28px)!important;max-width:460px!important;transform:translateX(-50%) translateZ(0)!important;border-radius:28px!important;padding:6px!important;background:var(--nav)!important;box-shadow:0 20px 40px -16px rgba(var(--r1),.6),0 0 0 1px rgba(var(--r1),.12)!important}
 html body.noselect #bnav{transform:translateX(-50%) translateY(190%)!important}
-html body #bnav button{height:52px!important;border-radius:22px!important;color:#7c6f9c!important}
-html body #bnav button.on{background:var(--g1)!important;color:#fff!important;box-shadow:0 10px 18px -10px rgba(192,38,211,.9)!important}
+html body #bnav button{height:52px!important;border-radius:22px!important;color:var(--navink)!important}
+html body #bnav button.on{background:var(--g1)!important;color:#fff!important;box-shadow:0 10px 18px -10px rgba(var(--r2),.9)!important}
 html body{padding-bottom:calc(96px + var(--sb))!important}
 /* progress */
-html body .pbar,html body.noselect .pbar{background:linear-gradient(90deg,#06b6d4,#7c3aed,#ec4899)!important}
+html body .pbar,html body.noselect .pbar{background:linear-gradient(90deg,var(--t5),var(--t1),var(--t3))!important}
 /* ===== Test screen: rangeen question + options ===== */
-html body.noselect #app .glass{background:var(--g1)!important;border:none!important;box-shadow:0 22px 38px -18px rgba(192,38,211,.85)!important}
+html body.noselect #app .glass{background:var(--g1)!important;border:none!important;box-shadow:0 22px 38px -18px rgba(var(--r2),.85)!important}
 html body.noselect #app .glass,html body.noselect #app .glass *{color:#fff!important}
 html body.noselect #app .glass h2{font-weight:700!important}
-html body.noselect #app .opt{background:#fff!important;color:#1f1147!important;border:2px solid #ece4ff!important;border-radius:20px!important;box-shadow:0 10px 20px -16px rgba(124,58,237,.7)!important}
+html body.noselect #app .opt{background:var(--card)!important;color:var(--ink)!important;border:2px solid var(--t1l)!important;border-radius:20px!important;box-shadow:0 10px 20px -16px rgba(var(--r1),.7)!important}
 html body.noselect #app .opt .optkey{border-radius:12px!important;font-weight:800}
-html body.noselect #app .opt:nth-child(4n+1) .optkey{background:#ede9fe!important;color:#6d28d9!important}
-html body.noselect #app .opt:nth-child(4n+2) .optkey{background:#fce7f3!important;color:#be185d!important}
-html body.noselect #app .opt:nth-child(4n+3) .optkey{background:#fef3c7!important;color:#b45309!important}
-html body.noselect #app .opt:nth-child(4n+4) .optkey{background:#cffafe!important;color:#0e7490!important}
-html body.noselect #app .opt.on{background:var(--g1)!important;border-color:transparent!important;color:#fff!important;box-shadow:0 16px 26px -14px rgba(192,38,211,.9)!important}
+html body.noselect #app .opt:nth-child(4n+1) .optkey{background:var(--t1l)!important;color:var(--t1d)!important}
+html body.noselect #app .opt:nth-child(4n+2) .optkey{background:var(--t3l)!important;color:var(--t3d)!important}
+html body.noselect #app .opt:nth-child(4n+3) .optkey{background:var(--t4l)!important;color:var(--t4d)!important}
+html body.noselect #app .opt:nth-child(4n+4) .optkey{background:var(--t5l)!important;color:var(--t5d)!important}
+html body.noselect #app .opt.on{background:var(--g1)!important;border-color:transparent!important;color:#fff!important;box-shadow:0 16px 26px -14px rgba(var(--r2),.9)!important}
 html body.noselect #app .opt.on .optkey{background:rgba(255,255,255,.3)!important;color:#fff!important}
+/* ===== baaki jagah ke rang bhi theme ke saath (chips, tags, leaderboard filter, footer) ===== */
+html body .bg-green-600{background-color:var(--t1)!important}
+html body .border-green-600,html body .border-green-500,html body .border-green-400{border-color:var(--t1)!important}
+html body .text-green-600,html body .text-green-700,html body .text-green-800,html body .text-green-900{color:var(--t1d)!important}
+html body .border-green-100,html body .border-green-200,html body .border-green-300{border-color:var(--t1m)!important}
+html body .bg-green-50,html body .bg-green-50\/60{background-color:rgba(var(--r1),.07)!important}
+html body .bg-green-100{background-color:var(--t1l)!important}
+html body .bg-green-200{background-color:var(--t1m)!important}
+html body .bg-green-600.text-white,html body .bg-green-600 *{color:#fff}
+html body .text-rose-500,html body .text-rose-600,html body .text-rose-700{color:var(--t3d)!important}
+html body .bg-rose-50,html body .to-rose-50{background-color:var(--t3l)!important;--tw-gradient-to:var(--t3l)!important}
+html body .ring-rose-200,html body .ring-rose-200\/80,html body .ring-rose-300{--tw-ring-color:rgba(var(--r3),.35)!important}
+html body .lbf-row button{color:var(--t1d)!important;background:var(--t1l)!important;border-color:var(--t1m)!important}
+html body .lbf-row button.on{color:#fff!important;background:var(--g1)!important;border-color:var(--t1)!important}
+html body .ft-wrap #ft{color:var(--t1d)!important}
 </style>
 </head>
 <body class="text-neutral-900 font-sans min-h-screen antialiased">
@@ -3204,12 +3222,12 @@ function renderInner() {
       ${ytCard()}
       <div class="pop glass mt-5 p-5 rounded-3xl">
         ${profiles.length ? `<div id="prof" class="flex flex-wrap gap-2 mb-3">${profiles.map((p, i) => `<button data-p="${i}" class="max-w-[60%] truncate px-3.5 py-2 rounded-full text-sm font-semibold border ${i === cur ? "bg-green-600 text-white border-green-600 shadow" : "bg-white text-green-700 border-green-200"}">${okPhoto(p.photo) ? `<img src="${p.photo}" alt="" class="inline-block w-5 h-5 rounded-full object-cover align-middle mr-1.5">` : ""}${esc(p.name)}</button>`).join("")}${profiles.length < MAXP ? `<button data-p="add" class="px-3.5 py-2 rounded-full text-sm font-semibold border ${cur >= profiles.length ? "bg-green-600 text-white border-green-600 shadow" : "border-dashed border-green-300 bg-white text-green-700"}">+ ${lang === "hi" ? "दूसरा नाम जोड़ें" : "Add another name"}</button>` : ""}</div>` : ""}
-        <div class="flex items-center gap-3 mb-3">
+        ${okPhoto(saved.photo) ? `<div class="flex items-center gap-3 mb-3"><button id="photoBtn" type="button" aria-label="${lang === "hi" ? "प्रोफ़ाइल फोटो बदलें" : "Change profile photo"}" class="relative shrink-0" style="background:none;border:0;padding:0"><span class="block w-14 h-14 rounded-full overflow-hidden bg-green-100 border-2 border-green-200"><img src="${saved.photo}" alt="" class="w-full h-full object-cover"></span><span aria-hidden="true" style="position:absolute;right:-3px;bottom:-3px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.3);display:grid;place-items:center;font-size:11px">\u{1F4F7}</span></button><input id="photoIn" type="file" accept="image/jpeg,image/png,image/webp" class="hidden"></div>` : `        <div class="flex items-center gap-3 mb-3">
           <div class="w-14 h-14 rounded-full overflow-hidden bg-green-100 border-2 border-green-200 grid place-items-center text-xl shrink-0">${okPhoto(saved.photo) ? `<img src="${saved.photo}" alt="" class="w-full h-full object-cover">` : "\u{1F464}"}</div>
           <div class="flex-1 flex items-center gap-3 flex-wrap"><button id="photoBtn" type="button" class="px-4 py-2 rounded-full ${btnLine} ${okPhoto(saved.photo) ? "" : "!border-red-300 !text-red-600"} text-sm">\u{1F4F7} ${okPhoto(saved.photo) ? (lang === "hi" ? "प्रोफ़ाइल फोटो बदलें" : "Change profile photo") : (lang === "hi" ? "प्रोफ़ाइल फोटो लगाएँ" : "Add profile photo")}</button></div>
           <input id="photoIn" type="file" accept="image/jpeg,image/png,image/webp" class="hidden">
         </div>
-        <p class="text-[.72rem] text-neutral-500 -mt-1 mb-3 leading-snug">\u{1F4F7} ${lang === "hi" ? "अगर आप अपनी फोटो लगाएँगे तो लीडरबोर्ड में आपकी वही फोटो दिखेगी। अपनी फोटो नहीं लगाना चाहते (खासकर लड़कियाँ) तो कोई भी दूसरी फोटो (फूल, प्रकृति, कार्टून आदि) लगा दें, तब वही फोटो दिखेगी। फोटो लगाना ज़रूरी है, पर अपनी ही हो, यह ज़रूरी नहीं।" : "Agar aap apni photo lagaoge to leaderboard mein wahi dikhegi. Apni photo nahi lagana chahte (khaaskar ladkiyan) to koi bhi doosri photo (phool, nature, cartoon etc.) laga do, tab wahi photo dikhegi. Photo lagana zaroori hai, par apni hi ho yeh zaroori nahi."}</p>
+        <p class="text-[.72rem] text-neutral-500 -mt-1 mb-3 leading-snug">\u{1F4F7} ${lang === "hi" ? "अगर आप अपनी फोटो लगाएँगे तो लीडरबोर्ड में आपकी वही फोटो दिखेगी। अपनी फोटो नहीं लगाना चाहते (खासकर लड़कियाँ) तो कोई भी दूसरी फोटो (फूल, प्रकृति, कार्टून आदि) लगा दें, तब वही फोटो दिखेगी। फोटो लगाना ज़रूरी है, पर अपनी ही हो, यह ज़रूरी नहीं।" : "Agar aap apni photo lagaoge to leaderboard mein wahi dikhegi. Apni photo nahi lagana chahte (khaaskar ladkiyan) to koi bhi doosri photo (phool, nature, cartoon etc.) laga do, tab wahi photo dikhegi. Photo lagana zaroori hai, par apni hi ho yeh zaroori nahi."}</p>`}
         ${state.saved ? (state.justSaved ? (state.dupNote ? `<div id="savedMsg" class="slidein mb-3 px-4 py-2.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-800 text-sm font-semibold">\u2714 ${lang === "hi" ? "इस नाम से पहले से कोई है, इसलिए आपका नाम" : "Is naam se pehle se koi hai, isliye aapka naam"} <b>${esc(state.dupNote)}</b> ${lang === "hi" ? "रखा गया है" : "rakha gaya hai"}</div>` : `<div id="savedMsg" class="slidein flex items-center gap-2 mb-3 px-4 py-2.5 rounded-2xl bg-green-50 border border-green-200 text-green-700 text-sm font-semibold">\u2714 ${lang === "hi" ? "आपका नाम इस डिवाइस पर सेव है" : "Your name is saved on this device"}</div>`) : "") : `<input id="nm" aria-label="${t.namePh}" value="${esc(state.name)}" maxlength="60" placeholder="${t.namePh}" autocomplete="off" autocapitalize="words" enterkeyhint="done" class="${inputCls} mb-1"><p class="text-[.72rem] text-neutral-500 mb-3 leading-snug">\u270D\uFE0F ${lang === "hi" ? "अपना नाम और surname एक साथ लिखें (जैसे: राहुल शर्मा)।" : "Apna name aur surname ek saath likho (jaise: Rahul Sharma)."}</p>`}
         ${villageHtml(inputCls)}${classPicker(state.cls)}
         ${state.saved ? "" : `<div id="svChk" class="flex flex-wrap gap-2 mt-3">${chkHtml()}</div>`}
@@ -4485,8 +4503,22 @@ function notifCss(n, ac) {
   if (n === "neon") return base + ".annbar{background:#0b1020!important;color:#e0e7ff!important;box-shadow:0 0 0 1px " + ac + ",0 12px 34px -8px " + ac + "!important}.annbar-b{background:" + ac + "!important;color:#fff!important}.annbar-p{background:" + ac + "!important}.annc{background:#0b1020!important;box-shadow:0 0 0 1.5px " + ac + ",0 0 24px -4px " + ac + "!important}.annc .at{color:" + ac + "!important}";
   return base;
 }
-const CTL_KEYS = ["theme", "notif", "village", "certAuto", "font", "play", "lb", "showAns", "shuf", "shufOpt", "offSub", "offCls", "win", "dayLim", "maxLeave", "negSub", "accent", "annBg", "annSec", "confetti", "qSec", "subSec", "cycle", "guide"];
+const CTL_KEYS = ["theme", "notif", "village", "certAuto", "font", "play", "lb", "showAns", "shuf", "shufOpt", "offSub", "offCls", "win", "dayLim", "maxLeave", "negSub", "accent", "annBg", "annSec", "confetti", "qSec", "subSec", "cycle", "guide", "thm"];
 function _shade(hex, f) { const n = parseInt(hex.slice(1), 16), c = k => Math.max(0, Math.min(255, Math.round(((n >> k) & 255) * f))); return "rgb(" + c(16) + "," + c(8) + "," + c(0) + ")"; }
+const _TK = ["t1", "t2", "t3", "t4", "t5", "bg1", "bg2", "bg3", "hdr", "ink", "nav", "navink", "card"];
+function _hx(x) { x = String(x || "").trim(); return /^#[0-9a-f]{6}$/i.test(x) ? x.toLowerCase() : ""; }
+function _rgb3(h) { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+function _toHex(a) { return "#" + a.map(c => Math.max(0, Math.min(255, Math.round(c))).toString(16).padStart(2, "0")).join(""); }
+function _mixW(h, f) { return _toHex(_rgb3(h).map(c => c + (255 - c) * f)); }
+function _darkH(h, f) { return _toHex(_rgb3(h).map(c => c * f)); }
+function thmClean(t) { const o = {}; if (t && typeof t === "object") _TK.forEach(k => { const h = _hx(t[k]); if (h) o[k] = h; }); return o; }
+function thmCss(t) {
+  if (!t || !Object.keys(t).length) return "";
+  let c = "";
+  ["t1", "t2", "t3", "t4", "t5"].forEach(k => { const h = t[k]; if (!h) return; c += "--" + k + ":" + h + ";--r" + k[1] + ":" + _rgb3(h).join(",") + ";"; if (k !== "t2") c += "--" + k + "l:" + _mixW(h, .88) + ";--" + k + "d:" + _darkH(h, .72) + ";"; if (k === "t1") c += "--t1m:" + _mixW(h, .75) + ";--inbg:" + _mixW(h, .96) + ";--inbd:" + _mixW(h, .75) + ";--ac:" + h + ";--ac2:" + _darkH(h, .72) + ";--acs:rgba(" + _rgb3(h).join(",") + ",.14);"; });
+  ["bg1", "bg2", "bg3", "hdr", "ink", "nav", "navink", "card"].forEach(k => { if (t[k]) c += "--" + k + ":" + t[k] + ";"; });
+  return ":root{" + c + "}";
+}
 function applyUiCfg(v) {
   v = v || {};
   CONF_ON = !_off(v.confetti);
@@ -4496,12 +4528,13 @@ function applyUiCfg(v) {
   const ns = {}; if (v.negSub && typeof v.negSub === "object") Object.keys(v.negSub).forEach(k => { const n = Number(v.negSub[k]); if (isFinite(n) && n >= 0 && n <= 5) ns[k] = n; });
   CTL = { play: !_off(v.play), lb: !_off(v.lb), showAns: !_off(v.showAns), shuf: !_off(v.shuf), shufOpt: !_off(v.shufOpt), offSub: _set(v.offSub), offCls: _set(v.offCls),
     win: { on: !!w.on && !_off(w.on), from: /^\d\d:\d\d$/.test(w.from || "") ? w.from : "00:00", to: /^\d\d:\d\d$/.test(w.to || "") ? w.to : "23:59" },
-    dayLim: Math.round(_num(v.dayLim, 0, 50, 0)), negSub: ns, accent: hex(v.accent) || ((THEMES[v.theme] || [])[1] || ""), annBg: hex(v.annBg) || ((THEMES[v.theme] || [])[2] || ""), theme: THEMES[v.theme] ? v.theme : "", notif: NOTIFS.indexOf(v.notif) >= 0 ? v.notif : "classic", annSec: Math.round(_num(v.annSec, 3, 60, 12)), village: false, cycle: !_off(v.cycle), subSec: (v.subSec && typeof v.subSec === "object") ? v.subSec : {}, guide: !_off(v.guide), certAuto: !_off(v.certAuto), font: CERT_FONTS.indexOf(String(v.font || "")) >= 0 ? String(v.font) : "" };
+    dayLim: Math.round(_num(v.dayLim, 0, 50, 0)), negSub: ns, accent: hex(v.accent) || ((THEMES[v.theme] || [])[1] || ""), annBg: hex(v.annBg) || ((THEMES[v.theme] || [])[2] || ""), theme: THEMES[v.theme] ? v.theme : "", notif: NOTIFS.indexOf(v.notif) >= 0 ? v.notif : "classic", annSec: Math.round(_num(v.annSec, 3, 60, 12)), village: false, cycle: !_off(v.cycle), subSec: (v.subSec && typeof v.subSec === "object") ? v.subSec : {}, guide: !_off(v.guide), thm: thmClean(v.thm), certAuto: !_off(v.certAuto), font: CERT_FONTS.indexOf(String(v.font || "")) >= 0 ? String(v.font) : "" };
   try {
     const bc = document.body.classList; bc.toggle("no-play", !CTL.play); bc.toggle("no-lb", !CTL.lb); bc.toggle("no-ans", !CTL.showAns); bc.toggle("no-guide", !CTL.guide);
     let st = document.getElementById("ctlCss"); if (!st) { st = document.createElement("style"); st.id = "ctlCss"; document.head.appendChild(st); }
     st.textContent = "body.no-play [data-nav=\"play\"],body.no-lb [data-nav=\"toppers\"]{display:none!important}body.no-lb #tabs [data-tab]:not([data-tab=\"students\"]){display:none!important}body.no-ans #revBtn{display:none!important}body.no-guide #guideBtn,body.no-guide #hpTip,body.no-guide [data-nav=\"help\"]{display:none!important}"
-      + (CTL.accent ? ":root{--ac:" + CTL.accent + ";--ac2:" + _shade(CTL.accent, .78) + ";--acs:" + CTL.accent + "24}" : "") + (CTL.annBg ? ".annbar{background:" + CTL.annBg + "!important}" : "") + (CTL.font ? ':root body,:root body *:not(svg):not(svg *):not(code){font-family:"' + CTL.font + '",Poppins,"Noto Sans Devanagari",system-ui,sans-serif!important}' : "") + notifCss(CTL.notif, CTL.accent || "#4f46e5");
+      + (CTL.accent ? ":root{--ac:" + CTL.accent + ";--ac2:" + _shade(CTL.accent, .78) + ";--acs:" + CTL.accent + "24}" : "") + (CTL.annBg ? ".annbar{background:" + CTL.annBg + "!important}" : "") + (CTL.font ? ':root body,:root body *:not(svg):not(svg *):not(code){font-family:"' + CTL.font + '",Poppins,"Noto Sans Devanagari",system-ui,sans-serif!important}' : "") + thmCss(CTL.thm) + notifCss(CTL.notif, CTL.thm.t1 || CTL.accent || "#4f46e5");
+    try { const mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.setAttribute("content", CTL.thm.bg1 || "#f6f3ff"); } catch (e) {}
     let lk = document.getElementById("ctlFont");
     if (CTL.font) { if (!lk) { lk = document.createElement("link"); lk.id = "ctlFont"; lk.rel = "stylesheet"; document.head.appendChild(lk); } lk.href = "https://fonts.googleapis.com/css2?family=" + CTL.font.replace(/ /g, "+") + ":wght@400;600;700;800&display=swap"; } else if (lk) lk.remove();
   } catch (e) {}
