@@ -1774,6 +1774,53 @@ html body .ring-rose-200,html body .ring-rose-200\/80,html body .ring-rose-300{-
 html body .lbf-row button{color:var(--t1d)!important;background:var(--t1l)!important;border-color:var(--t1m)!important}
 html body .lbf-row button.on{color:#fff!important;background:var(--g1)!important;border-color:var(--t1)!important}
 html body .ft-wrap #ft{color:var(--t1d)!important}
+/* ===== naye rang (admin se badalte hain): sahi/galat, result hero, gold, streak, roz aane wala card ===== */
+:root{--ok:#16a34a;--okl:#dcfce7;--okm:#86efac;--okd:#166534;--bad:#dc2626;--badl:#fee2e2;--badm:#fca5a5;--badd:#991b1b;--hiA:#34d399;--hiB:#7c3aed;--hiC:#5b21b6;--midA:#fcd34d;--midB:#f59e0b;--midC:#b45309;--lowA:#fda4af;--lowB:#f43f5e;--lowC:#be123c;--gold:#f59e0b;--goldl:#fffbeb;--goldm:#fde68a;--goldd:#92400e;--fire:#ea580c;--firel:#fff7ed;--firem:#fed7aa;--fired:#9a3412;--dk:#111827;--mut:#6b7280;--star:#fbbf24}
+html body .rs-hero.t3{background:linear-gradient(150deg,var(--hiA),var(--hiB) 55%,var(--hiC))!important}
+html body .rs-hero.t2{background:linear-gradient(150deg,var(--midA),var(--midB) 55%,var(--midC))!important}
+html body .rs-hero.t1{background:linear-gradient(150deg,var(--lowA),var(--lowB) 55%,var(--lowC))!important}
+html body .rs-card{background:var(--card)!important}
+html body .rs-card .kstars span svg{fill:var(--star)!important}
+html body .rs-card .kstars span.off svg{fill:#d1d5db!important}
+html body .rs-st{background:var(--card)!important;border-top-color:var(--t1)!important}
+html body .rs-st.g{border-top-color:var(--ok)!important}html body .rs-st.g b{color:var(--ok)!important}
+html body .rs-st.r{border-top-color:var(--bad)!important}html body .rs-st.r b{color:var(--bad)!important}
+html body .rs-st.b{border-top-color:var(--t5)!important}html body .rs-st.b b{color:var(--t5d)!important}
+html body .rs-st span{color:var(--mut)!important}
+html body .rs-skip{margin-top:10px;font-size:.78rem;font-weight:700;color:var(--goldd)}
+html body .rs-rank{background:var(--dk)!important}html body .rs-rank b{color:var(--star)!important}
+html body .chl{background:radial-gradient(90% 120% at 0 0,rgba(253,224,71,.35),transparent 55%),var(--g1)!important}
+html body .th-card{background:linear-gradient(135deg,var(--goldl),var(--goldm))!important}
+html body .bg-amber-50{background-color:var(--goldl)!important}
+html body .border-amber-200{border-color:var(--goldm)!important}
+html body .text-amber-800,html body .text-amber-900{color:var(--goldd)!important}
+html body .kst{background:var(--firel)!important;border-color:var(--firem)!important;color:var(--fired)!important}
+html body .kst b{color:var(--fire)!important}html body .kd{background:var(--firem)!important}html body .kd.on{background:var(--fire)!important}
+html body .kd.tod:not(.on){background:transparent!important;border-color:var(--fire)!important}
+/* test ke baad: sahi / galat / chhoda review */
+html body .rv-card{border:1.5px solid var(--t1l);border-radius:18px;padding:12px 14px;background:var(--card);font-size:.86rem;line-height:1.5}
+html body .rv-card.rv-ok{border-color:var(--okm)!important;background:var(--okl)!important}
+html body .rv-card.rv-bad{border-color:var(--badm)!important;background:var(--badl)!important}
+html body .rv-card.rv-skip{border-color:var(--goldm)!important;background:var(--goldl)!important}
+html body .rv-ok .rv-ans{color:var(--okd);font-weight:700}html body .rv-bad .rv-ans{color:var(--badd);font-weight:700}html body .rv-skip .rv-ans{color:var(--goldd);font-weight:700}
+html body .rv-right{color:var(--okd);font-weight:700;margin-top:3px}html body .rv-lb{font-weight:500;opacity:.8}
+html body .rv-tabs{display:flex;gap:6px;flex-wrap:wrap}
+html body .rv-chip{padding:7px 13px;border-radius:999px;font-size:.74rem;font-weight:700;background:var(--card);color:var(--t1d);border:1.5px solid var(--t1m)}
+html body .rv-chip.on{background:var(--g1);color:#fff;border-color:transparent}html body .rv-chip b{margin-left:3px}
+/* roz aane wala card */
+html body .dl{margin:12px auto 0;max-width:420px;border-radius:20px;padding:11px 14px;text-align:left;font-size:.8rem;font-weight:600;line-height:1.45;background:var(--card);border:1.5px solid var(--t1m);box-shadow:0 10px 22px -16px rgba(var(--r1),.5)}
+html body .dl-risk{background:var(--firel);border-color:var(--fire);color:var(--fired);animation:dlPulse 1.8s ease-in-out infinite}
+html body .dl-ok{background:var(--okl);border-color:var(--okm);color:var(--okd)}
+html body .dl-cold{background:var(--goldl);border-color:var(--goldm);color:var(--goldd)}
+html body .dl-todo{background:var(--t1l);border-color:var(--t1m);color:var(--t1d)}
+html body .dl-sub{margin-top:5px;font-size:.72rem}
+html body .dl-msg{margin-top:6px;padding:6px 10px;border-radius:12px;background:rgba(255,255,255,.7);font-size:.74rem}
+html body .dl-go{display:inline-block;margin-top:8px;padding:8px 16px;border-radius:999px;background:var(--g1);color:#fff;font-weight:800;font-size:.76rem}
+html body .dl-rm{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;padding-top:8px;border-top:1px dashed rgba(0,0,0,.16);font-size:.74rem}
+html body input.dl-tm{width:auto!important;border-radius:10px!important;padding:5px 8px!important;font-size:.8rem;background:#fff!important}
+html body .dl-bt{margin-left:auto;padding:7px 14px;border-radius:999px;background:var(--g1);color:#fff;font-weight:800;font-size:.74rem}
+html body .dl-lk{text-decoration:underline;font-weight:700;background:none;border:0;color:inherit;padding:0 4px}
+@keyframes dlPulse{50%{box-shadow:0 0 0 4px rgba(var(--r4),.28)}}
 </style>
 </head>
 <body class="text-neutral-900 font-sans min-h-screen antialiased">
@@ -3179,7 +3226,7 @@ function render() {
   if (state.screen !== "quiz" && pendingAnn.length) { const q = pendingAnn.splice(0); setTimeout(() => deliver(q), 350); }
   $("langBtn").classList.toggle("hidden", state.screen === "quiz");
   const a = document.activeElement, ai = a && a.id, ss = a && a.selectionStart;
-  const key = [state.screen, state.qi, lang, state.lbTab, state.lbCls, state.lbSub, state.review].join("|"), fresh = key !== _rk; _rk = key;
+  const key = [state.screen, state.qi, lang, state.lbTab, state.lbCls, state.lbSub, state.review, state.rvf].join("|"), fresh = key !== _rk; _rk = key;
   renderInner();
   if (fresh && state.screen !== "quiz") { const ap = $("app"); ap.classList.remove("screen-in"); void ap.offsetWidth; ap.classList.add("screen-in"); setTimeout(() => ap.classList.remove("screen-in"), 450); }
   if (fresh && state.screen === "leaderboard" && state.lbTab === "toppers") setTimeout(() => { if (state.screen === "leaderboard" && state.lbTab === "toppers" && results.length) podBurst(); }, 1900);
@@ -3217,6 +3264,7 @@ function renderInner() {
         <h1 class="gtext text-[2.1rem] leading-tight font-extrabold tracking-tight mt-4">${t.title}</h1>
         <p class="text-neutral-500 mt-2 text-sm">${t.sub}</p>
         ${streakChip()}
+        ${dailyHtml()}
         <div class="flex justify-center items-center gap-1.5 mt-4 font-bold tracking-tight" style="flex-wrap:nowrap;white-space:nowrap;font-size:.64rem"><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gradient-to-b from-white to-rose-50 text-rose-700 ring-1 ring-rose-200/80 shadow-md shadow-rose-300/40 backdrop-blur-sm animate__animated animate__fadeInUp active:scale-95 transition" style="animation-delay:0s"><span class="text-indigo-500">\u{1F4DD}</span>${QCOUNT} ${t.qs}</span>${NEG > 0 ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gradient-to-b from-white to-rose-50 text-rose-700 ring-1 ring-rose-200/80 shadow-md shadow-rose-300/40 backdrop-blur-sm animate__animated animate__fadeInUp active:scale-95 transition" style="animation-delay:.08s"><span class="text-rose-500">\u2796</span>${lang === "hi" ? "गलत पर &minus;" : "Wrong &minus;"}${NEG}</span>` : ""}<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gradient-to-b from-white to-rose-50 text-rose-700 ring-1 ring-rose-200/80 shadow-md shadow-rose-300/40 backdrop-blur-sm animate__animated animate__fadeInUp active:scale-95 transition" style="animation-delay:.16s"><span class="text-amber-500 inline-block animate__animated animate__swing animate__infinite" style="animation-duration:2.6s">\u23F1</span>${t.timed}</span><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gradient-to-b from-white to-rose-50 text-rose-700 ring-1 ring-rose-200/80 shadow-md shadow-rose-300/40 backdrop-blur-sm animate__animated animate__fadeInUp active:scale-95 transition" style="animation-delay:.24s"><span class="text-emerald-500 inline-block animate__animated animate__pulse animate__infinite" style="animation-duration:2.2s">\u{1F3C6}</span>${t.rankW}</span></div>
       </div>
       ${ytCard()}
@@ -3300,6 +3348,7 @@ function renderInner() {
 
   if (state.screen === "result") {
     const total = state.questions.length, pct = Math.round(state.score / total * 100);
+    const skipped = Math.max(0, total - (state.right != null ? state.right : state.score) - (state.wrong != null ? state.wrong : 0));
     const same = results.filter(r => r.cls === state.cls && r.subjectKey === state.subKey);
     const rank = same.findIndex(r => r.id === state.resultId) + 1;
     app.innerHTML = `
@@ -3322,10 +3371,12 @@ function renderInner() {
           <div class="rs-st r"><b>${state.wrong != null ? state.wrong : total - state.score}</b><span>${t.wro}</span></div>
           <div class="rs-st b"><b>${state.timeMs ? fmtT(state.timeMs) : "-"}</b><span>${t.timeL}</span></div>
         </div>
+        ${skipped > 0 ? `<p class="rs-skip">\u2796 ${lang === "hi" ? "छोड़े गए सवाल: " + skipped + " (इन पर कोई नंबर नहीं कटा)" : "Chhode hue sawal: " + skipped + " (inpar koi number nahi kata)"}</p>` : ""}
         ${state.neg > 0 && state.wrong > 0 ? `<p class="mt-3 text-xs font-semibold text-red-600">${lang === "hi" ? "नेगेटिव मार्किंग" : "Negative marking"}: ${state.wrong} &times; ${state.neg} = &minus;${Math.round(state.wrong * state.neg * 100) / 100} &middot; ${lang === "hi" ? "बिना हल किए सवाल पर कटौती नहीं" : "no cut on skipped questions"}</p>` : ""}
         ${topProgressHtml()}
         ${challengeHtml(pct)}
         ${rank > 0 ? `<div class="rs-rank">${t.rank} <b>#${rank}</b></div>` : ""}
+        ${dailyResultHtml()}
         ${state.saveErr ? `<button id="retrySave" class="mt-4 px-5 py-2.5 rounded-full ${btnMain} text-sm">${t.retrySave}</button>` : ""}
         <div class="flex gap-2 mt-6 justify-center"><button id="shareBtn" class="px-4 py-2 rounded-full ${btnLine} text-sm">${t.share}</button><button id="revBtn" class="px-4 py-2 rounded-full ${btnLine} text-sm">${state.review ? t.hide : t.review}</button></div>
         ${state.review ? reviewHtml() : ""}
@@ -3337,6 +3388,7 @@ function renderInner() {
     $("goLb3").onclick = () => { state.lbCls = ""; state.lbClsPicked = false; state.lbSub = ""; state.lbSubPicked = false; state.lbTab = "students"; state.lbSort = "latest"; state.metSeen = 0; state.screen = "leaderboard"; render(); };
     $("retake").onclick = () => { state.screen = "start"; render(); };
     $("revBtn").onclick = () => { state.review = !state.review; render(); };
+    document.querySelectorAll("#app [data-rvf]").forEach(b => { b.onclick = () => { const y = window.scrollY; state.rvf = b.dataset.rvf; render(); window.scrollTo(0, y); }; });
     $("shareBtn").onclick = shareResult;
     if ($("chBtn")) $("chBtn").onclick = shareChallenge;
     if ($("chLb")) $("chLb").onclick = () => { state.lbCls = ""; state.lbClsPicked = false; state.lbSub = ""; state.lbSubPicked = false; state.lbTab = "students"; state.lbSort = "latest"; state.metSeen = 0; state.screen = "leaderboard"; render(); };
@@ -3624,6 +3676,7 @@ async function submitTest() {
   const timeMs = Math.max(1000, Date.now() - (state.startedAt || Date.now()));
   state.timeMs = timeMs;
   const total = state.questions.length;
+  state.review = CTL.showAns !== false; state.rvf = (wrong + (total - right - wrong)) > 0 ? "bad" : "all";
   if (total > 0 && right >= total) markMastered(state.name, state.subName, state.cls);
   state.pendingId = null;
   state.pending = { name: state.name.trim().replace(/\s+/g, " "), cls: state.cls, subject: state.subName, subjectKey: state.subKey, medium: state.testLang || lang, score, right, wrong, neg, total, timeMs, leaves: state.leaves || 0, createdAt: Date.now() };
@@ -3646,8 +3699,12 @@ function topProgressHtml() {
   return `<div class="mt-5 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-left"><div class="text-xs font-bold text-amber-900 mb-2">\u{1F3AF} ${hi ? "टॉपर प्रोग्रेस" : "Topper progress"}: ${nd.length}/${SUBS.length} ${hi ? "विषय में 50/50" : "subject mein 50/50"}${nd.length === SUBS.length && cur ? " \u2014 " + (hi ? "अभी टॉपर " : "abhi topper ") + esc(cur.name) + (hi ? " है (कम समय)" : " hai (kam time)") : ""}</div><div class="flex flex-wrap gap-1.5">${chips}</div></div>`;
 }
 function reviewHtml() {
-  return `<div class="text-left mt-6 space-y-3">` + state.questions.map((q, i) => { const Q = q.Q, a = state.answers[i], c = _cv(Q), ok = a === c;
-    return `<div class="rounded-2xl border ${ok ? "rv-ok" : "border-red-200 bg-red-50/60"} p-3.5 text-sm"><div class="font-semibold">${i + 1}. ${esc(Q.q)}</div><div class="mt-1 ${ok ? "rv-oktxt" : "text-red-600"}">${ok ? "\u2714" : "\u2718"} ${esc(Q.options[a] ?? "-")}</div>${ok ? "" : `<div class="rv-oktxt">\u2714 ${esc(Q.options[c] ?? "")}</div>`}</div>`; }).join("") + `</div>`;
+  const hi = lang === "hi", rows = state.questions.map((q, i) => { const Q = q.Q, a = state.answers[i], c = _cv(Q), skipped = a === null || a === undefined, ok = !skipped && a === c; return { Q, a, c, i, skipped, ok, st: ok ? "ok" : skipped ? "skip" : "bad" }; });
+  const nOk = rows.filter(r => r.ok).length, nBad = rows.filter(r => r.st === "bad").length, nSk = rows.filter(r => r.skipped).length, f = state.rvf || "all";
+  const tabs = [["all", hi ? "सभी" : "Sab", rows.length], ["bad", hi ? "गलत" : "Galat", nBad], ["ok", hi ? "सही" : "Sahi", nOk], ["skip", hi ? "छोड़े" : "Chhode", nSk]];
+  const chips = tabs.map(x => `<button type="button" data-rvf="${x[0]}" class="rv-chip${f === x[0] ? " on" : ""}">${x[1]} <b>${x[2]}</b></button>`).join("");
+  const body = rows.filter(r => f === "all" || r.st === f).map(r => `<div class="rv-card rv-${r.st}"><div class="font-semibold">${r.i + 1}. ${esc(r.Q.q)}</div><div class="rv-ans" style="margin-top:4px">${r.ok ? "\u2714" : r.skipped ? "\u2796" : "\u2718"} <span class="rv-lb">${hi ? "आपका जवाब" : "Aapka jawab"}:</span> ${r.skipped ? (hi ? "छोड़ दिया" : "Chhoda") : esc(r.Q.options[r.a] ?? "-")}</div>${r.ok ? "" : `<div class="rv-right">\u2714 <span class="rv-lb">${hi ? "सही जवाब" : "Sahi jawab"}:</span> ${esc(r.Q.options[r.c] ?? "")}</div>`}</div>`).join("") || `<div class="text-sm py-4 text-center" style="opacity:.6">${hi ? "इस सूची में कोई सवाल नहीं" : "Is list mein koi sawal nahi"}</div>`;
+  return `<div class="text-left mt-6"><div class="rv-tabs">${chips}</div><div class="space-y-3 mt-3">${body}</div></div>`;
 }
 // Test ke baad: dost ko bulao aur dekho dono mein kaun tez hai
 function challengeText() {
@@ -4503,9 +4560,9 @@ function notifCss(n, ac) {
   if (n === "neon") return base + ".annbar{background:#0b1020!important;color:#e0e7ff!important;box-shadow:0 0 0 1px " + ac + ",0 12px 34px -8px " + ac + "!important}.annbar-b{background:" + ac + "!important;color:#fff!important}.annbar-p{background:" + ac + "!important}.annc{background:#0b1020!important;box-shadow:0 0 0 1.5px " + ac + ",0 0 24px -4px " + ac + "!important}.annc .at{color:" + ac + "!important}";
   return base;
 }
-const CTL_KEYS = ["theme", "notif", "village", "certAuto", "font", "play", "lb", "showAns", "shuf", "shufOpt", "offSub", "offCls", "win", "dayLim", "maxLeave", "negSub", "accent", "annBg", "annSec", "confetti", "qSec", "subSec", "cycle", "guide", "thm"];
+const CTL_KEYS = ["theme", "notif", "village", "certAuto", "font", "play", "lb", "showAns", "shuf", "shufOpt", "offSub", "offCls", "win", "dayLim", "maxLeave", "negSub", "accent", "annBg", "annSec", "confetti", "qSec", "subSec", "cycle", "guide", "thm", "daily"];
 function _shade(hex, f) { const n = parseInt(hex.slice(1), 16), c = k => Math.max(0, Math.min(255, Math.round(((n >> k) & 255) * f))); return "rgb(" + c(16) + "," + c(8) + "," + c(0) + ")"; }
-const _TK = ["t1", "t2", "t3", "t4", "t5", "bg1", "bg2", "bg3", "hdr", "ink", "nav", "navink", "card"];
+const _TK = ["t1", "t2", "t3", "t4", "t5", "bg1", "bg2", "bg3", "hdr", "ink", "nav", "navink", "card", "ok", "bad", "hi", "mid", "low", "gold", "fire", "dk", "mut", "star"];
 function _hx(x) { x = String(x || "").trim(); return /^#[0-9a-f]{6}$/i.test(x) ? x.toLowerCase() : ""; }
 function _rgb3(h) { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
 function _toHex(a) { return "#" + a.map(c => Math.max(0, Math.min(255, Math.round(c))).toString(16).padStart(2, "0")).join(""); }
@@ -4517,6 +4574,12 @@ function thmCss(t) {
   let c = "";
   ["t1", "t2", "t3", "t4", "t5"].forEach(k => { const h = t[k]; if (!h) return; c += "--" + k + ":" + h + ";--r" + k[1] + ":" + _rgb3(h).join(",") + ";"; if (k !== "t2") c += "--" + k + "l:" + _mixW(h, .88) + ";--" + k + "d:" + _darkH(h, .72) + ";"; if (k === "t1") c += "--t1m:" + _mixW(h, .75) + ";--inbg:" + _mixW(h, .96) + ";--inbd:" + _mixW(h, .75) + ";--ac:" + h + ";--ac2:" + _darkH(h, .72) + ";--acs:rgba(" + _rgb3(h).join(",") + ",.14);"; });
   ["bg1", "bg2", "bg3", "hdr", "ink", "nav", "navink", "card"].forEach(k => { if (t[k]) c += "--" + k + ":" + t[k] + ";"; });
+  if (t.ok) c += "--ok:" + t.ok + ";--okl:" + _mixW(t.ok, .88) + ";--okm:" + _mixW(t.ok, .62) + ";--okd:" + _darkH(t.ok, .6) + ";";
+  if (t.bad) c += "--bad:" + t.bad + ";--badl:" + _mixW(t.bad, .9) + ";--badm:" + _mixW(t.bad, .62) + ";--badd:" + _darkH(t.bad, .6) + ";";
+  ["hi", "mid", "low"].forEach(k => { if (t[k]) c += "--" + k + "A:" + _mixW(t[k], .4) + ";--" + k + "B:" + t[k] + ";--" + k + "C:" + _darkH(t[k], .7) + ";"; });
+  if (t.gold) c += "--gold:" + t.gold + ";--goldl:" + _mixW(t.gold, .92) + ";--goldm:" + _mixW(t.gold, .68) + ";--goldd:" + _darkH(t.gold, .5) + ";";
+  if (t.fire) c += "--fire:" + t.fire + ";--firel:" + _mixW(t.fire, .92) + ";--firem:" + _mixW(t.fire, .72) + ";--fired:" + _darkH(t.fire, .66) + ";";
+  ["dk", "mut", "star"].forEach(k => { if (t[k]) c += "--" + k + ":" + t[k] + ";"; });
   return ":root{" + c + "}";
 }
 function applyUiCfg(v) {
@@ -4528,7 +4591,7 @@ function applyUiCfg(v) {
   const ns = {}; if (v.negSub && typeof v.negSub === "object") Object.keys(v.negSub).forEach(k => { const n = Number(v.negSub[k]); if (isFinite(n) && n >= 0 && n <= 5) ns[k] = n; });
   CTL = { play: !_off(v.play), lb: !_off(v.lb), showAns: !_off(v.showAns), shuf: !_off(v.shuf), shufOpt: !_off(v.shufOpt), offSub: _set(v.offSub), offCls: _set(v.offCls),
     win: { on: !!w.on && !_off(w.on), from: /^\d\d:\d\d$/.test(w.from || "") ? w.from : "00:00", to: /^\d\d:\d\d$/.test(w.to || "") ? w.to : "23:59" },
-    dayLim: Math.round(_num(v.dayLim, 0, 50, 0)), negSub: ns, accent: hex(v.accent) || ((THEMES[v.theme] || [])[1] || ""), annBg: hex(v.annBg) || ((THEMES[v.theme] || [])[2] || ""), theme: THEMES[v.theme] ? v.theme : "", notif: NOTIFS.indexOf(v.notif) >= 0 ? v.notif : "classic", annSec: Math.round(_num(v.annSec, 3, 60, 12)), village: false, cycle: !_off(v.cycle), subSec: (v.subSec && typeof v.subSec === "object") ? v.subSec : {}, guide: !_off(v.guide), thm: thmClean(v.thm), certAuto: !_off(v.certAuto), font: CERT_FONTS.indexOf(String(v.font || "")) >= 0 ? String(v.font) : "" };
+    dayLim: Math.round(_num(v.dayLim, 0, 50, 0)), negSub: ns, accent: hex(v.accent) || ((THEMES[v.theme] || [])[1] || ""), annBg: hex(v.annBg) || ((THEMES[v.theme] || [])[2] || ""), theme: THEMES[v.theme] ? v.theme : "", notif: NOTIFS.indexOf(v.notif) >= 0 ? v.notif : "classic", annSec: Math.round(_num(v.annSec, 3, 60, 12)), village: false, cycle: !_off(v.cycle), subSec: (v.subSec && typeof v.subSec === "object") ? v.subSec : {}, guide: !_off(v.guide), thm: thmClean(v.thm), daily: dailyClean(v.daily), certAuto: !_off(v.certAuto), font: CERT_FONTS.indexOf(String(v.font || "")) >= 0 ? String(v.font) : "" };
   try {
     const bc = document.body.classList; bc.toggle("no-play", !CTL.play); bc.toggle("no-lb", !CTL.lb); bc.toggle("no-ans", !CTL.showAns); bc.toggle("no-guide", !CTL.guide);
     let st = document.getElementById("ctlCss"); if (!st) { st = document.createElement("style"); st.id = "ctlCss"; document.head.appendChild(st); }
@@ -4538,6 +4601,7 @@ function applyUiCfg(v) {
     let lk = document.getElementById("ctlFont");
     if (CTL.font) { if (!lk) { lk = document.createElement("link"); lk.id = "ctlFont"; lk.rel = "stylesheet"; document.head.appendChild(lk); } lk.href = "https://fonts.googleapis.com/css2?family=" + CTL.font.replace(/ /g, "+") + ":wght@400;600;700;800&display=swap"; } else if (lk) lk.remove();
   } catch (e) {}
+  try { const dj = JSON.stringify(CTL.daily), prev = window._dlj; window._dlj = dj; if (dj !== (prev === undefined ? JSON.stringify(dailyClean(null)) : prev) && (state.screen === "start" || state.screen === "result")) render(); } catch (e) {}
   try { if (was !== QSEC && state.screen !== "quiz") render(); else if ((!CTL.play && state.screen === "play") || (!CTL.guide && state.screen === "help") || (!CTL.lb && state.screen === "leaderboard" && state.lbTab !== "students") || (!CTL.showAns && state.review)) render(); } catch (e) {}
   let o = document.getElementById("maintOv");
   if (v.maint) {
@@ -4580,6 +4644,55 @@ function kidDone(ratio) {
   try { const m = document.querySelector("#app .kmsg"); if (m && !document.querySelector("#app .kst")) m.insertAdjacentHTML("afterend", "<div>" + streakCard(true, sk.isNew) + "</div>"); } catch (e) {}
   try { if (sk.isNew && STREAK_GOALS.includes(sk.n)) setTimeout(() => { try { confetti(); } catch (e) {} }, 500); } catch (e) {}
 }
+
+// ===== ROZ AANE KA SYSTEM: streak bachao, aaj kitne students aaye, roz ka calendar reminder (admin se on/off) =====
+function dailyClean(d) { d = d && typeof d === "object" ? d : {}; return { on: !_off(d.on), risk: !_off(d.risk), count: !_off(d.count), remind: !_off(d.remind), msg: String(d.msg || "").slice(0, 160), time: /^\d\d:\d\d$/.test(d.time || "") ? d.time : "18:00" }; }
+function _dcfg() { return CTL && CTL.daily ? CTL.daily : dailyClean(null); }
+function _leftTxt() { const e = new Date(); e.setHours(24, 0, 0, 0); const m = Math.max(1, Math.round((e - Date.now()) / 60000)), h = Math.floor(m / 60), mm = m % 60, hi = lang === "hi"; return h > 0 ? h + (hi ? " घंटे " : " ghante ") + mm + (hi ? " मिनट" : " min") : mm + (hi ? " मिनट" : " min"); }
+function _todayCnt() { const t0 = new Date(); t0.setHours(0, 0, 0, 0); const st = new Set(); (results || []).forEach(r => { if (r && r.createdAt >= t0.getTime()) st.add(nk(r.name) + "|" + r.cls); }); return st.size; }
+function remindGet() { try { return localStorage.getItem("amrit_remind") || ""; } catch (e) { return ""; } }
+function _p2(n) { return String(n).padStart(2, "0"); }
+function _remStart(tm) { const hm = String(tm || "18:00").split(":"), d = new Date(); d.setHours(Number(hm[0]) || 18, Number(hm[1]) || 0, 0, 0); if (d.getTime() < Date.now()) d.setDate(d.getDate() + 1); return d; }
+function _fmtL(d) { return d.getFullYear() + _p2(d.getMonth() + 1) + _p2(d.getDate()) + "T" + _p2(d.getHours()) + _p2(d.getMinutes()) + "00"; }
+function remindLink(tm) {
+  const st = _remStart(tm), en = new Date(st.getTime() + 15 * 60000);
+  return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("\u{1F4DA} Aaj ka Amrit Tiwari Test") + "&details=" + encodeURIComponent("Roz 1 test do, streak bachao! https://www.amritbhai.shop/test.html") + "&dates=" + _fmtL(st) + "/" + _fmtL(en) + "&recur=" + encodeURIComponent("RRULE:FREQ=DAILY") + "&ctz=Asia%2FKolkata";
+}
+function remindIcs(tm) {
+  const st = _remStart(tm), en = new Date(st.getTime() + 15 * 60000), now = new Date();
+  const z = now.getUTCFullYear() + _p2(now.getUTCMonth() + 1) + _p2(now.getUTCDate()) + "T" + _p2(now.getUTCHours()) + _p2(now.getUTCMinutes()) + _p2(now.getUTCSeconds()) + "Z";
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Amrit Tiwari Test//HI", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:amrit-test-daily@amritbhai.shop", "DTSTAMP:" + z, "DTSTART:" + _fmtL(st), "DTEND:" + _fmtL(en), "RRULE:FREQ=DAILY", "SUMMARY:Aaj ka Amrit Tiwari Test", "DESCRIPTION:Roz 1 test do\\, streak bachao! https://www.amritbhai.shop/test.html", "BEGIN:VALARM", "TRIGGER:PT0M", "ACTION:DISPLAY", "DESCRIPTION:Test ka time ho gaya!", "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" })); a.download = "amrit-test-reminder.ics"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+}
+function remindHtml(D) {
+  if (!D.remind) return ""; const r = remindGet(), hi = lang === "hi";
+  if (r) return `<div class="dl-rm"><span>\u23F0 ${hi ? "रोज़ याद दिलाएंगे" : "Roz yaad dilayenge"}: <b>${esc(r)}</b></span><span style="margin-left:auto"><button type="button" data-rmics class="dl-lk">${hi ? "फ़ाइल (iPhone)" : "File (iPhone)"}</button><button type="button" data-rmx class="dl-lk">${hi ? "बदलें" : "Badlein"}</button></span></div>`;
+  return `<div class="dl-rm"><span>\u23F0 ${hi ? "रोज़ रिमाइंडर" : "Roz reminder"}</span><input type="time" id="rmTime" value="${esc(D.time)}" class="dl-tm"><button type="button" id="rmSet" class="dl-bt">${hi ? "लगाओ" : "Lagao"}</button></div>`;
+}
+function dailyHtml() {
+  const D = _dcfg(); if (!D.on) return "";
+  const g = streakGet(), hi = lang === "hi", n = g.n, hadDays = streakDays().days.length > 0; let cls, main, go = "";
+  const goBtn = `<button type="button" data-dlgo class="dl-go">${hi ? "अभी टेस्ट दो" : "Abhi test do"} \u25B6</button>`;
+  if (g.today) { cls = "ok"; main = `\u2705 ${hi ? "आज का टेस्ट हो गया! कल फिर आना" : "Aaj ka test ho gaya! Kal phir aana"} \u2014 ${n} ${hi ? "दिन की स्ट्रीक" : "din ki streak"} \u{1F525}<div class="dl-sub">${hi ? "अगला दिन शुरू होने में" : "Agla din shuru hone mein"} ${_leftTxt()}</div>`; }
+  else if (n > 0 && D.risk) { cls = "risk"; main = `\u{1F525} ${n} ${hi ? "दिन की स्ट्रीक टूटने में" : "din ki streak toot-ne mein"} <b>${_leftTxt()}</b> ${hi ? "बचे हैं! अभी 1 टेस्ट दो" : "bache hain! Abhi 1 test do"}`; go = goBtn; }
+  else if (hadDays && n === 0 && D.risk) { cls = "cold"; main = hi ? "आपकी स्ट्रीक टूट गई \u2014 कोई बात नहीं, आज से नई शुरू करो! \u{1F4AA}" : "Streak toot gayi \u2014 koi baat nahi, aaj se nayi shuru karo! \u{1F4AA}"; go = goBtn; }
+  else { cls = "todo"; main = hi ? "\u{1F4C5} आज का टेस्ट बाकी है \u2014 सिर्फ़ 1 टेस्ट दो और स्ट्रीक शुरू करो" : "\u{1F4C5} Aaj ka test baaki hai \u2014 sirf 1 test do aur streak shuru karo"; go = goBtn; }
+  const cnt = D.count ? _todayCnt() : 0;
+  const sub = cnt > 0 ? `<div class="dl-sub">\u{1F465} ${hi ? "आज" : "Aaj"} <b>${cnt}</b> ${hi ? "छात्र टेस्ट दे चुके हैं" : "students test de chuke hain"}${g.today ? "" : (hi ? " \u2014 आप कब?" : " \u2014 aap kab?")}</div>` : "";
+  const msg = D.msg ? `<div class="dl-msg">${esc(D.msg)}</div>` : "";
+  return `<div class="dl dl-${cls}"><div>${main}</div>${sub}${msg}${go}${remindHtml(D)}</div>`;
+}
+function dailyResultHtml() {
+  const D = _dcfg(); if (!D.on) return ""; const g = streakGet(), hi = lang === "hi", n = g.today ? g.n : g.n + 1;
+  return `<div class="dl dl-ok" style="margin-top:20px"><div>\u{1F525} ${n} ${hi ? "दिन की स्ट्रीक" : "din ki streak"} \u2014 ${hi ? "कल फिर आओ, स्ट्रीक " + (n + 1) + " हो जाएगी!" : "kal phir aao, streak " + (n + 1) + " ho jayegi!"}</div>${remindHtml(D)}</div>`;
+}
+document.addEventListener("click", e => {
+  const b = e.target && e.target.closest ? e.target.closest("#rmSet,[data-rmx],[data-rmics],[data-dlgo]") : null; if (!b) return;
+  if (b.id === "rmSet") { const v = (document.getElementById("rmTime") || {}).value || _dcfg().time; try { localStorage.setItem("amrit_remind", v); } catch (x) {} window.open(remindLink(v), "_blank"); render(); }
+  else if (b.hasAttribute("data-rmics")) remindIcs(remindGet() || _dcfg().time);
+  else if (b.hasAttribute("data-rmx")) { try { localStorage.removeItem("amrit_remind"); } catch (x) {} render(); }
+  else if (b.hasAttribute("data-dlgo")) { const g = document.querySelector("#app .glass"); if (g) g.scrollIntoView({ behavior: "smooth", block: "center" }); }
+});
 
 render();
 
